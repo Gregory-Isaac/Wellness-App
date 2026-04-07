@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imgProgress"
+            android:src="@drawable/ic_progress"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerInside"
+            android:contentDescription="Progress header"/>
+
+        <TextView
+            android:id="@+id/txtProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Progress Data"
+            android:textSize="18sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnRefresh"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Refresh Progress"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnGoNutrition"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Go to Nutrition"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnGoWeeklyGoals"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Go to Weekly Goals"/>
+    </LinearLayout>
+</ScrollView>

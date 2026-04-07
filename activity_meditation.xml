@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F1F8E9"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/imgMeditation"
+        android:src="@drawable/ic_meditation"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:scaleType="centerInside"
+        android:contentDescription="Meditation image"/>
+
+    <TextView
+        android:id="@+id/txtMeditationHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Meditation Time 🧘"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/txtMeditation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Relax your mind.\nFocus on your breathing.\nStay calm for 5 minutes."
+        android:textSize="18sp"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnNextSession"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Next Session"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnGoMotivation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Go to Motivation"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnGoExercise"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Go to Exercise"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

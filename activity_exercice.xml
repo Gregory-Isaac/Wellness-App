@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imgExercise"
+            android:src="@drawable/ic_exercise"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerInside"
+            android:contentDescription="Exercise icon"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Today's Workout Plan:\n• 15 Push-ups\n• 20 Squats\n• 10 Min Jog\n• 1 Min Plank"
+            android:layout_marginTop="10dp"
+            android:textSize="18sp"/>
+
+        <Button
+            android:id="@+id/btnStartWorkout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Workout"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btnGoHealth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Go to Health Tips"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnGoHydration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Go to Hydration Tracker"
+            android:layout_marginTop="10dp"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#3F51B5"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+  <ImageView
+      android:id="@+id/imgSplash"
+      android:src="@drawable/ic_launcher_background"
+      android:layout_width="150dp"
+      android:layout_height="150dp"
+      android:contentDescription="App Logo"/>
+
+  <TextView
+      android:id="@+id/txtSplash"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="Wellness App"
+      android:textSize="28sp"
+      android:textColor="#FFFFFF"
+      android:textStyle="bold"
+      android:layout_marginTop="20dp"/>
+</LinearLayout>

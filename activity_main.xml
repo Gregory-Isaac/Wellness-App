@@ -1,0 +1,21 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button android:id="@+id/btnExercise" android:text="Exercise"/>
+        <Button android:id="@+id/btnHealth" android:text="Health"/>
+        <Button android:id="@+id/btnHydration" android:text="Hydration"/>
+        <Button android:id="@+id/btnMeditation" android:text="Meditation"/>
+        <Button android:id="@+id/btnMotivation" android:text="Motivation"/>
+        <Button android:id="@+id/btnNutrition" android:text="Nutrition"/>
+        <Button android:id="@+id/btnProgress" android:text="Progress"/>
+        <Button android:id="@+id/btnWeeklyGoals" android:text="Weekly Goals"/>
+
+    </LinearLayout>
+</ScrollView>

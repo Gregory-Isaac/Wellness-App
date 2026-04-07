@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imgWeeklyGoals"
+            android:src="@drawable/ic_weeklygoals"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerInside"
+            android:contentDescription="Weekly goals header"/>
+
+        <TextView
+            android:id="@+id/txtWeeklyGoals"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Weekly Goals"
+            android:textSize="18sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnNextGoal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Next Goal"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnGoProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Go to Progress"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnGoHealth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Go to Health Tips"/>
+    </LinearLayout>
+</ScrollView>
